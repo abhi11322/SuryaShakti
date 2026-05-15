@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- File: app/src/main/res/values/strings.xml -->
+<resources>
+    <string name="app_name">Surya-Shakti</string>
+    <string name="dashboard_title">Surya-Shakti Dashboard</string>
+    <string name="add_data">Add Data</string>
+    <string name="solar_generation">Solar Generation (kWh)</string>
+    <string name="electricity_consumption">Electricity Consumption (kWh)</string>
+    <string name="unit_rate">Unit Rate (₹/kWh)</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="prosumer">Prosumer</string>
+    <string name="consumer">Consumer</string>
+    <string name="total_generation">Total Generation</string>
+    <string name="total_consumption">Total Consumption</string>
+    <string name="total_savings">Total Savings</string>
+    <string name="net_energy">Net Energy</string>
+    <string name="weather_suggestion">Weather &amp; Suggestion</string>
+    <string name="history">Entry History</string>
+    <string name="no_entries">No entries yet</string>
+    <string name="channel_name">Surya-Shakti Alerts</string>
+    <string name="channel_description">Daily solar energy suggestions and alerts</string>
+    <string name="notification_title">☀️ Surya-Shakti</string>
+</resources>
+
