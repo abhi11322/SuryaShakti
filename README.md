@@ -24,9 +24,8 @@ Surya-Shakti is a modern, data-driven Android application designed to help users
 
 ## 📸 Screenshots
 
-| Home Screen | Analytics | Smart Suggestions |
-|---|---|---|
-| ![Home](https://via.placeholder.com/200x400?text=Home+Screen) | ![Analytics](https://via.placeholder.com/200x400?text=Analytics) | ![Suggestions](https://via.placeholder.com/200x400?text=Suggestions) |
+
+<img width="748" height="536" alt="Screenshot 2026-05-14 193849" src="https://github.com/user-attachments/assets/9dc713b8-86cd-4909-be94-bec4e10df316" />
 
 ## ⚙️ Setup Instructions
 
